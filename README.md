@@ -3,8 +3,7 @@
 </p>
 
 <p align="center">
-  DevOps Engineer focused on building reliable, scalable, and automated systems —<br/>
-  from CI/CD pipelines to cloud infrastructure and monitoring.
+  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=700&lines=Automating+infrastructure%2C+one+pipeline+at+a+time;Cloud+%7C+CI%2FCD+%7C+Kubernetes+%7C+Terraform;Building+systems+that+scale+reliably" alt="Typing animation" />
 </p>
 
 <p align="center">
@@ -62,3 +61,16 @@
   <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" />
   <img src="https://img.shields.io/badge/Windows-0078D6?style=flat-square&logo=windows&logoColor=white" />
 </p>
+
+<br/>
+
+<h3 align="center">Contribution Activity</h3>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/anuraggurumurthy/anuraggurumurthy/output/github-contribution-grid-snake-dark.svg" />
+    <img alt="Contribution snake animation" src="https://raw.githubusercontent.com/anuraggurumurthy/anuraggurumurthy/output/github-contribution-grid-snake.svg" />
+  </picture>
+</p>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1120,100:1E293B&height=100&section=footer" width="100%" alt="footer wave" />
